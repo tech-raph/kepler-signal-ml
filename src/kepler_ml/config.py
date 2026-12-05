@@ -1,11 +1,15 @@
 from dataclasses import dataclass
 from pathlib import Path
 
+# src/kepler_ml/config.py -> project root (valid for editable installs).
+PROJECT_ROOT: Path = Path(__file__).resolve().parents[2]
+
+
 @dataclass(frozen=True)
 class DatasetPaths:
     """Paths to raw Kepler CSV files."""
 
-    raw_dir: str = "data/raw"
+    raw_dir: Path = PROJECT_ROOT / "data" / "raw"
     train_filename: str = "exoTrain.csv"
     test_filename: str = "exoTest.csv"
 
