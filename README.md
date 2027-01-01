@@ -30,3 +30,20 @@ kepler_ml
 ```
 
 (`python -m kepler_ml` also works.)
+
+## Tests and checks
+
+Run these from the project root with the virtual environment activated:
+
+```bash
+pytest          # run the tests
+mypy            # check type hints
+ruff check      # lint (add --fix to apply safe fixes)
+ruff format     # format the code in place
+```
+
+Run everything before committing:
+
+```bash
+ruff format && ruff check && mypy && pytest
+```

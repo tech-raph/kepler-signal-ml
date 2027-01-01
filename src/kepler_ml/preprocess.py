@@ -29,4 +29,5 @@ def load_kepler_data(csv_path: Path) -> tuple[np.ndarray, np.ndarray]:
 
     return labels, flux
 
+
 # def normalize_star_series(flux: np.ndarray) -> np.ndarray:
